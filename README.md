@@ -54,16 +54,3 @@ current_focus:
 &nbsp;&nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
-</div>
-
----
-
-<div align="center">
-
-*"“I build my own.”"* <br> *"“Kendi yerimi inşa ederim.”"*
-
-<br/>
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer)
-
-</div>
