@@ -1,17 +1,3 @@
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkumertgecgel/utkumertgecgel/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkumertgecgel/utkumertgecgel/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/utkumertgecgel/utkumertgecgel/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</picture>
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 ```yaml
@@ -26,7 +12,6 @@ current_focus:
   building:
     - "Production-Grade AI Inference APIs with FastAPI"
     - "Computer Vision Pipelines for Real-World Applications"
-    - "Personal Portfolio Website (Coming Soon)"
 
   exploring:
     - "MLOps Tooling: MLflow, DVC, Weights & Biases"
@@ -52,5 +37,4 @@ current_focus:
 &nbsp;&nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-utkumertgecgel-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkumertgecgel)
 &nbsp;&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
